@@ -111,7 +111,7 @@ By the end of this module, participants will be able to:
 * Learning Support: 
 
   
-  * [Dmytro Sergii]()
+  * [Dmytro Bonislavskyi](https://www.linkedin.com/in/dmytro-bonislavskyi/)
   * [Engr Shiraz]()
   
 
