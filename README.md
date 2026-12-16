@@ -110,11 +110,9 @@ By the end of this module, participants will be able to:
   
 * Learning Support: 
 
-  
   * [Dmytro Bonislavskyi](https://www.linkedin.com/in/dmytro-bonislavskyi/)
-  * [Engr Shiraz]()
+  * [Shiraz Latif](https://www.linkedin.com/in/shiraz-latif/)
   
-
 ## Delivery of the Learning Module
 
 This module will include live learning sessions and optional asynchronous work periods. During live learning sessions, the Technical Facilitator will introduce and explain key concepts and demonstrate core skills. Learning is facilitated during this time. Before and after each live learning session, the instructional team will be available to answer questions about the module's core concepts. Optional work periods are to be used to seek help from peers, the Learning Support team, and to work through the homework and assignments in the learning module, with access to live help. Content is not facilitated, but rather, this time should be driven by participants. We encourage participants to come to these work periods with questions and problems to work through. 
@@ -139,7 +137,7 @@ Participants are encouraged to engage actively during the learning module. The k
 |Work| Fri., Feb. 19 | Work Period |
 |Live| Tue., Feb. 23 | 7. Optimization |
 |Work| Fri., Feb. 26 | Work Period |
-|Deadline| Mon., Feb. 29 | Assignment 2 Due |
+|Deadline| Mon., Mar. 1 | Assignment 2 Due |
 
 ### Requirements
 
