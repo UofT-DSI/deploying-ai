@@ -101,20 +101,18 @@ By the end of this module, participants will be able to:
 
 ## Contacts
 
-### Deploying AI - Cohort 5 (October 2026)
+### Deploying AI - Doctoral Certificate (February 2027)
 
 **Questions can be submitted to the _help_ channel on Slack**
 
 * Technical Facilitator: 
-  * [Jesús Calderón](https://www.linkedin.com/in/jcalderon/)
+  * [Rogelio Cuevas](https://www.linkedin.com/in/cuevasr/)
   
 * Learning Support: 
 
+  * [Dmytro Bonislavskyi](https://www.linkedin.com/in/dmytro-bonislavskyi/)
+  * [Shiraz Latif](https://www.linkedin.com/in/shiraz-latif/)
   
-  * [Sergii Khomych](https://www.linkedin.com/in/sergey-khomich-96350088/)
-  * [Aditya Kulkarni](https://www.linkedin.com/in/aditya-s-kulkarni/)
-  
-
 ## Delivery of the Learning Module
 
 This module will include live learning sessions and optional asynchronous work periods. During live learning sessions, the Technical Facilitator will introduce and explain key concepts and demonstrate core skills. Learning is facilitated during this time. Before and after each live learning session, the instructional team will be available to answer questions about the module's core concepts. Optional work periods are to be used to seek help from peers, the Learning Support team, and to work through the homework and assignments in the learning module, with access to live help. Content is not facilitated, but rather, this time should be driven by participants. We encourage participants to come to these work periods with questions and problems to work through. 
@@ -123,25 +121,23 @@ Participants are encouraged to engage actively during the learning module. The k
 
 ## Schedule
 
-## Deploying AI - Doctoral Certificate (June 2026)
+## Deploying AI - Doctoral Certificate (February 2027)
 
 |Type |Date        |Topic                             |
 |-----|------------|----------------------------------|
-|Live| Tue., Oct. 20 | 1. Introduction to AI Engineering and Foundation Models|
-|Live| Thu., Oct. 22 | 2. Evaluating Foundation Models |
-|Work| Fri., Oct. 23 | Work Period |
-|Live| Tue., Oct. 27 | 3. Prompt Engineering |
-|Live| Thu., Oct. 29 | 4. Retrieval Augmented Generation |
-|Work| Fri., Oct. 30| Work Period |
-|Deadline| Mon., Nov 2 | Assignment 1 Due |
-|Live| Tue., Nov. 3 | 5.  Agents |
-|Live| Thu., Nov. 5 | 6.  Fine Tuning |
-|Work| Fri., Nov. 6 | Work Period |
-|Live| Tue., Nov. 10 | 7.  Data Set Engineering |
-|Live| Tue., Nov. 12 | 8.  Optimization |
-|Work| Fri., Nov. 13 | Work Period |
-|Deadline| Mon., Nov. 16 | Assignment 2 Due |
-
+|Live| Tue., Feb. 2 | 1. Introduction to AI Engineering and Foundation Models|
+|Live| Thu., Feb. 4 | 2. Evaluating Foundation Models |
+|Work| Fri., Feb. 5 | Work Period |
+|Live| Tue., Feb. 9 | 3. Prompt Engineering |
+|Live| Thu., Feb. 11| 4. Retrieval Augmented Generation |
+|Work| Fri., Feb 12 | Work Period |
+|Deadline| Mon., Feb. 15 | Assignment 1 Due |
+|Live| Tue., Feb. 16 | 5.  Agents |
+|Live| Thu., Feb. 18 | 6. Fine Tuning and Data Set Engineering |
+|Work| Fri., Feb. 19 | Work Period |
+|Live| Tue., Feb. 23 | 7. Optimization |
+|Work| Fri., Feb. 26 | Work Period |
+|Deadline| Mon., Mar. 1 | Assignment 2 Due |
 
 ### Requirements
 
