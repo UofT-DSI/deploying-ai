@@ -1,1 +1,9 @@
 .gradio
+
+# to avoid pushing .sqlite & .jsonl files
+05_src/documents/pitchfork/*.jsonl
+05_src/documents/pitchfork/*.sqlite
+05_src/documents/embeddings_batches/*.*
+
+# to avoid pushing generated logs
+06_logs/*.log
